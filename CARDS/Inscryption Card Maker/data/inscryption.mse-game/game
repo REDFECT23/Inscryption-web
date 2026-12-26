@@ -1,0 +1,113 @@
+﻿mse version: 2.0.0
+short name: Inscryption
+full name: Inscryption
+icon: card_back.png
+position hint: 2302
+installer group: inscryption/game
+
+card field:
+	type: choice
+	name: background
+	description: The type of card
+	choice: normal
+	choice: rare
+	choice: terrain
+	
+card field:
+	type: text
+	name: name
+	card list visible: true
+	card list name: Name
+	card list column: 1
+	card list width: 150
+	description: The name of the card.
+	
+card field:
+	type: text
+	name: power
+	card list visible: true
+	card list name: Power
+	card list column: 3
+	card list width: 50
+	description: The card's power.
+	
+card field:
+	type: text
+	name: health
+	card list visible: true
+	card list name: Health
+	card list column: 4
+	card list width: 50
+	description: The card's health.
+
+card field:
+	type: image
+	name: image
+	description: The card's image.
+	
+card field:
+	type: image
+	name: sigil
+	description: The card's sigil(s).
+	
+card field:
+	type: image
+	name: sigil1
+	description: The card's sigil(s).
+	
+card field:
+	type: image
+	name: sigil2
+	description: The card's sigil(s).
+	
+card field:
+	type: choice
+	name: cost
+	card list visible: true
+	card list name: Cost
+	card list column: 2
+	card list width: 100
+	description: The card's cost
+	choice: None
+	choice: 1 Blood
+	choice: 2 Blood
+	choice: 3 Blood
+	choice: 4 Blood
+	choice: 1 Bone
+	choice: 2 Bones
+	choice: 3 Bones
+	choice: 4 Bones
+	choice: 5 Bones
+	choice: 6 Bones
+	choice: 7 Bones
+	choice: 8 Bones
+	choice: 9 Bones
+	choice: 10 Bones
+	choice: 1 Energy
+	choice: 2 Energy
+	choice: 3 Energy
+	choice: 4 Energy
+	choice: 5 Energy
+	choice: 6 Energy
+	choice: Orange
+	choice: Green
+	choice: Blue
+	choice: Orange/Blue
+	choice: Green/Orange
+	choice: Blue/Green
+	choice: Tri-Color
+	
+card field:
+	type: choice
+	name: tribe
+	card list visible: true
+	card list name: Cost
+	card list column: 5
+	card list width: 100
+	description: The card's tribe
+	choice: None
+	choice: Canine
+	choice: Avian
+	choice: Reptile
+	choice: Hooved
+	choice: Insect

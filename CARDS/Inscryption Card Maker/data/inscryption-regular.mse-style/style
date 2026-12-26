@@ -1,0 +1,135 @@
+﻿mse version: 2.0.0
+short name: Card
+game: Inscryption
+full name: A regular creature card
+installer group: inscryption/regular
+icon: card.png
+position hint: 2302
+
+depends on:
+	package: Inscryption.mse-game
+	
+card width: 125
+card height: 190
+card dpi: 120
+card background: rgb(200,200,200)
+
+card style:
+	
+	name:
+		top: 9
+		left: 12
+		height: 21
+		width: 101
+		alignment: center middle overflow-shrink
+		font:
+			name: HEAVYWEIGHT
+			size: 18
+			color: rgb(0,0,0)
+			
+	power:
+		top: 132
+		left: 9
+		height: 36
+		width: 20
+		alignment: center middle overflow-shrink
+		font:
+			name: HEAVYWEIGHT
+			size: 28
+			color: rgb(0,0,0)
+			
+	health:
+		top: 141
+		left: 97
+		height: 36
+		width: 20
+		alignment: center middle overflow-shrink
+		font:
+			name: HEAVYWEIGHT
+			size: 28
+			color: rgb(0,0,0)
+	
+	background:
+		top: 0
+		left: 0
+		height: 190
+		width: 125
+		render style: image
+		choice images:
+			normal: card_bg.png
+			rare: card_empty_rare.png
+			terrain: card_terrain_empty.png
+
+	image:
+		top: 33
+		left: 6
+		height: 94
+		width: 114
+		
+	sigil:
+		top: 134
+		left: 39
+		height: 49
+		width: 49
+		
+	sigil1:
+		top: 134
+		left: 63
+		height: 25
+		width: 25
+		
+	sigil2:
+		top: 158
+		left: 39
+		height: 25
+		width: 25
+	
+	cost:
+		top: 21
+		left: 72
+		height: 48
+		width: 48
+		render style: image
+		choice images:
+			None: cost_none.png
+			1 Blood: cost_1blood.png
+			2 Blood: cost_2blood.png
+			3 Blood: cost_3blood.png
+			4 Blood: cost_4blood.png
+			1 Bone: cost_1bone.png
+			2 Bones: cost_2bone.png
+			3 Bones: cost_3bone.png
+			4 Bones: cost_4bone.png
+			5 Bones: cost_5bone.png
+			6 Bones: cost_6bone.png
+			7 Bones: cost_7bone.png
+			8 Bones: cost_8bone.png
+			9 Bones: cost_9bone.png
+			10 Bones: cost_10bone.png
+			1 Energy: cost_1energy.png
+			2 Energy: cost_2energy.png
+			3 Energy: cost_3energy.png
+			4 Energy: cost_4energy.png
+			5 Energy: cost_5energy.png
+			6 Energy: cost_6energy.png
+			Orange: cost_orangegem.png
+			Green: cost_greengem.png
+			Blue: cost_bluegem.png
+			Orange/Blue: cost_orangebluegem.png
+			Green/Orange: cost_greenorangegem.png
+			Blue/Green: cost_bluegreengem.png
+			Tri-Color: cost_trigem.png
+		
+	tribe:
+		top: 9
+		left: 2
+		height: 58
+		width: 38
+		render style: image
+		choice images:
+			None: tribeicon_none.png
+			Canine: tribeicon_canine.png
+			Avian: tribeicon_bird.png
+			Reptile: tribeicon_reptile.png
+			Hooved: tribeicon_hooved.png
+			Insect: tribeicon_insect.png
