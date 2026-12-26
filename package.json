@@ -1,0 +1,12 @@
+{
+  "name": "leshy-table",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Браузерная карточная игра у старого стола по мотивам Act 1 Inscryption. Чистые HTML5/CSS3/JS, без сборки.",
+  "type": "module",
+  "scripts": {
+    "assets": "node tools/sync-assets.mjs",
+    "check": "node tools/check.mjs",
+    "serve": "python3 -m http.server 3000"
+  }
+}
